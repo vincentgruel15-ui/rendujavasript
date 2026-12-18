@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(238, 11, 11);
+}
+
+li{
+    color: aqua;
+    font-size: medium;
+}
+
+.text_bleu{
+    color: rgb(0, 151, 244);
+}
+
+.text_violet{
+    color: rgb(255, 34, 240);
+}
+
+.text_orange{
+    color: chocolate;
+}
+
+
+.chewy-regular {
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.div_texte{
+    width: 200px;
+}
+
+body{
+    transition: 0.3;
+}body.dark{
+background: #121212 !important;
+color:white;
+}
+
+.contenu{
+    display:none;
+}
+
+.contenu.active{
+    display:block;
+}
+
+.tab.active{
+    background-color: rgb(0, 0, 0);
+    color:white;
+}
+
+#sage{
+ color:rgb(0, 151, 244)
+}
+
+#reyna{
+ color:rgb(255, 34, 240)
+}
+
+#brimstone{
+ color:chocolate
+}
